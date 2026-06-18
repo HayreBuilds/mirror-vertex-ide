@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🚀 Hayre IDE
+# 🚀 VertexIDE
 
 **A Full-Featured, AI-Powered Integrated Development Environment with Real-Time Collaboration & Code Intelligence**
 
-[![GitHub stars](https://img.shields.io/github/stars/Hayredin950/Hayre-IDE?style=social)](https://github.com/Hayredin950/Hayre-IDE/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Hayredin950/Hayre-IDE?style=social)](https://github.com/Hayredin950/Hayre-IDE/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/Hayredin950/vertex-ide?style=social)](https://github.com/Hayredin950/vertex-ide/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Hayredin950/vertex-ide?style=social)](https://github.com/Hayredin950/vertex-ide/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -18,41 +18,39 @@
 ## ✨ Key Features
 
 ### 🧠 AI & Code Intelligence
-- **Code Completion**: Smart context-aware code suggestions powered by LLMs
+- **AI Agent**: GPT-5.1 powered autonomous coding with tools
 - **Code Generation**: Auto-generate entire functions, components, and files from natural language
-- **Code Review**: Get detailed analysis, suggestions, and improvements for your code
-- **Refactoring**: Automated intelligent refactoring and code cleanup
-- **Documentation**: Generate professional documentation for your codebase
+- **File System**: Full file management (read/write/delete/move/copy)
+- **Terminal Access**: Streaming shell command execution
+- **Web Search**: Real-time web search for docs and libraries
+- **Image Generation**: AI image generation and saving
 
 ### 💻 Integrated Development Environment
 - **Multi-Language Support**: JavaScript, TypeScript, Python, Go, Rust, SQL, HTML, CSS, Markdown
-- **Code Editor**: Built on CodeMirror with syntax highlighting, themes, and keyboard shortcuts
-- **Terminal Emulator**: Integrated terminal with full shell access
-- **File System**: Full file management and tree browser
-- **Git Integration**: Visual git operations, commits, and diff viewer
+- **Code Editor**: Beautiful UI with shadcn components
+- **Terminal Emulator**: Integrated terminal with streaming output
+- **File System Tree**: Visual file management
+- **Git Integration**: Git operations via terminal
 
 ### 🎨 Modern UI/UX
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile
-- **Dark & Light Themes**: Choose your preferred working environment
-- **Rich Component Library**: Beautiful, accessible UI components from Radix and shadcn
-- **Animations**: Smooth transitions and micro-interactions for a polished experience
-- **Keyboard-First**: Full keyboard accessibility and shortcuts
+- **Responsive Design**: Works seamlessly on desktop
+- **Dark Theme**: Beautiful dark mode
+- **Rich Component Library**: shadcn/ui + Radix UI
+- **Animations**: Smooth transitions
 
 ### 🔧 Developer Tools
-- **Real-Time Sync**: Instant collaboration with team members
-- **Hot Reload**: Fast refresh during development
-- **Type Safety**: Full TypeScript support for reliability
+- **Type Safety**: Full TypeScript support
 - **Build System**: Optimized Vite-based tooling
-- **API Server**: Robust backend with Express and Drizzle ORM
+- **API Server**: Robust Express backend
 
 ## 🛠️ Tech Stack
 
 | Layer | Technologies |
 |-------|---------------|
-| **Frontend** | React, TypeScript, Vite, Tailwind CSS, Radix UI, shadcn/ui, CodeMirror |
-| **Backend** | Node.js, Express, Drizzle ORM, Pino, Zod |
-| **AI** | LLM integration for code intelligence |
-| **Styling** | Tailwind CSS, Framer Motion, Recharts |
+| **Frontend** | React, TypeScript, Vite, Tailwind CSS, Radix UI, shadcn/ui |
+| **Backend** | Node.js, Express, OpenAI API |
+| **AI** | GPT-5.1 with function calling |
+| **Styling** | Tailwind CSS |
 | **Build** | Vite, esbuild, TypeScript |
 
 ## 🚀 Quick Start
@@ -64,42 +62,40 @@
 ### Installation
 ```bash
 # Clone the repo
-git clone https://github.com/Hayredin950/Hayre-IDE.git
-cd Hayre-IDE
+git clone https://github.com/Hayredin950/vertex-ide.git
+cd vertex-ide
 
-# Install dependencies (for both frontend and backend)
-cd hayre-ide/artifacts/hayre-cli && npm install
-cd ../api-server && npm install
+# Install dependencies
+npm install
+cd server && npm install
 
-# Start backend
+# Start backend (in server/)
 npm run dev
 
-# In a new terminal, start frontend
-cd ../hayre-cli
+# In a new terminal, start frontend (in root/)
 npm run dev
 ```
 
 ### Usage
-Open your browser and go to http://localhost:5173 - Hayre IDE is ready to use!
+Open your browser and go to http://localhost:5173 - VertexIDE is ready to use!
 
 ## 📂 Project Structure
 ```
-hayre-ide/
-├── artifacts/
-│   ├── api-server/          # Express backend API
-│   │   ├── src/
-│   │   │   ├── lib/
-│   │   │   ├── middlewares/
-│   │   │   └── routes/
-│   │   └── package.json
-│   └── hayre-cli/           # React frontend IDE
-│       ├── public/
-│       ├── src/
-│       │   ├── components/  # UI components
-│       │   ├── hooks/       # Custom hooks
-│       │   ├── lib/         # Utilities
-│       │   └── pages/       # IDE pages
-│       └── package.json
+vertex-ide/
+├── server/               # Express backend API
+│   ├── src/
+│   │   ├── lib/
+│   │   ├── middlewares/
+│   │   └── routes/
+│   └── package.json
+├── src/                  # React frontend IDE
+│   ├── components/       # UI components
+│   ├── hooks/            # Custom hooks
+│   ├── lib/              # Utilities
+│   └── pages/            # IDE pages
+├── public/               # Static assets
+├── package.json
+└── README.md
 ```
 
 ## 🌟 Highlights
